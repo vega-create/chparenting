@@ -6,6 +6,10 @@
  *   node scripts/coupang.mjs search "兒童學習褲" [--limit 8] [--yaml]
  *   node scripts/coupang.mjs deeplink "https://www.tw.coupang.com/vp/products/123" [...更多網址]
  *   node scripts/coupang.mjs plan scripts/coupang-plan.json        # 依計畫檔逐篇列出候選商品
+ *   node scripts/coupang.mjs images                                # 把文章 products 的酷澎圖下載成本站 webp（寫完商品一定要跑）
+ *
+ * 為什麼要 images：API 給的 ads-partners.tw.coupang.com 圖網址會被擋廣告外掛擋掉、也可能失效，
+ * 讀者看到破圖。下載後縮成 200px webp 放 public/images/products/，frontmatter 改指本站路徑。
  *
  * 金鑰放在 repo 根目錄的 .env（已 gitignore）：
  *   COUPANG_ACCESS_KEY=...
@@ -20,6 +24,8 @@
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
+import os from 'node:os';
+import { execFileSync } from 'node:child_process';
 
 const DOMAIN = 'https://api-gateway.tw.coupang.com';
 const BASE = '/v2/providers/affiliate_open_api/apis/openapi/v1';
@@ -97,6 +103,42 @@ function toYaml(items) {
   ).join('\n');
 }
 
+// 把 src/content/posts 裡 products 的外部酷澎圖片換成本站 webp（可重複執行，已換過的會跳過）
+async function localizeImages() {
+  const postsDir = 'src/content/posts';
+  const outDir = 'public/images/products';
+  fs.mkdirSync(outDir, { recursive: true });
+  const re = /^(\s*image:\s*)"?(https:\/\/[^"\s]*coupang[^"\s]*)"?\s*$/gm;
+  let changed = 0, failed = 0;
+  for (const f of fs.readdirSync(postsDir).filter((n) => n.endsWith('.md'))) {
+    const file = path.join(postsDir, f);
+    const text = fs.readFileSync(file, 'utf8');
+    const matches = [...text.matchAll(re)];
+    if (!matches.length) continue;
+    let out = text;
+    for (const [line, prefix, url] of matches) {
+      const name = crypto.createHash('sha1').update(url).digest('hex').slice(0, 16) + '.webp';
+      const dest = path.join(outDir, name);
+      if (!fs.existsSync(dest)) {
+        try {
+          const res = await fetch(url, { redirect: 'follow' });
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          const tmp = path.join(os.tmpdir(), 'coupang-' + name + '.src');
+          fs.writeFileSync(tmp, Buffer.from(await res.arrayBuffer()));
+          execFileSync('cwebp', ['-quiet', '-q', '82', '-resize', '200', '0', tmp, '-o', dest]);
+          fs.unlinkSync(tmp);
+        } catch (e) {
+          failed++; console.log(`✗ ${f}：${url.slice(0, 60)}… ${e.message}`); continue;
+        }
+      }
+      out = out.replace(line, `${prefix}"/images/products/${name}"`);
+      changed++;
+    }
+    if (out !== text) { fs.writeFileSync(file, out); console.log(`✓ ${f}`); }
+  }
+  console.log(`完成：換了 ${changed} 張${failed ? `，${failed} 張失敗（保留原網址）` : ''}`);
+}
+
 function printList(items) {
   items.forEach((p, i) => {
     console.log(`${String(i + 1).padStart(2)}. NT$${p.price}${p.rocket ? ' 🚀' : ''}  ${p.name}`);
@@ -131,8 +173,10 @@ async function main() {
         await new Promise((r) => setTimeout(r, 1300)); // 每分鐘上限 50 次
       }
     }
+  } else if (cmd === 'images') {
+    await localizeImages();
   } else {
-    console.log('用法：search <關鍵字> [--limit n] [--yaml] | deeplink <url...> | plan [plan.json]');
+    console.log('用法：search <關鍵字> [--limit n] [--yaml] | deeplink <url...> | plan [plan.json] | images');
   }
 }
 

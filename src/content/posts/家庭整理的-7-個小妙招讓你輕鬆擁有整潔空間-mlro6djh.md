@@ -17,22 +17,22 @@ author: "薇佳媽媽"
 products:
   - name: "BangJiaShi 幫家適 掀蓋式透明收納箱"
     price: 178
-    image: "https://ads-partners.tw.coupang.com/image1/GDUFV9GnOX2sXBBwGNpAfcpBS1ZLEPWkZRFjfV88virUduYxdmKvRHlYAHlnkYMhv1-f-RT4bO6KrtTORA-4_9s6AVz5ZaMInuIbIx2aIYITOls1WfOrEFpxQo_oDhIKvEGg4lHx2s3Tjpfv7zmHxr9NO0ZQCDwzjuVXtj045RSAgnZlTd6zIgsrS8q3YQmkeFiC5kkfvdK1Yf561RR3aQN06lB7rXfxUdYbOrl8Vmy7aOGS7-adutukQpVoCTw_xTCJK_zCtOD5USC0DxZ_JpBNJ40rqLTA8G2UxdNY8Crvp9OZZo6cqnn2k6TpJRRkrAioUhoaN1bGjjpL2rrdH_FO6Fo="
+    image: "/images/products/4bf04310dd54c26a.webp"
     url: "https://coupa.ng/cq6Rhh"
     note: "掀蓋透明箱，一眼看到裡面是什麼"
   - name: "NIIMBOT 標籤機 B1"
     price: 649
-    image: "https://ads-partners.tw.coupang.com/image1/0hmVJXK9Muy11E9v0oNsXtqxx1gJ6CummxQkwg59uwKwc-wLtv9s1s6X7EocGRLtsxr01OzSaJ8oBrmlFxpw_-xoCcM1PX8NKikLOV4oyNvPN_HXIFLVA832yhaofBtFlXuCm1_uozByCgeK4DxfwzunkU14MzLHcOEDmfbIyB1JEQIT07iBxm-EONw_H_dLgoknfGq5hqW54WnVxXdrBpcOzis6v4HJTlzbFVX_iOUmB78ho5j5IpksC-oiq3Lk1YOZtjMSb2PTKfWF_eX-0FBCLV8bMcJjrB5MJyFdgrVkKHxxv_NOi6Np8IAtoOKc7IpWaZgklBKwnYCiWhbNPS7hCWs="
+    image: "/images/products/897bd5e4ed228b5c.webp"
     url: "https://coupa.ng/cq6Rhi"
     note: "手機連線印標籤，收納盒分類用"
   - name: "Craftsman In Storage 收納職人 北歐童話棉麻方型束口折疊收納籃/洗衣籃/髒衣籃"
     price: 208
-    image: "https://ads-partners.tw.coupang.com/image1/kW-ofMN1QQW2nB33kaJQLEOyhvXWQ0TTsgwGwBxa4jeo1xJgBVwz3cLOJ602vCUBXN4eVmkQFYFEtE9k5vj6EGExZ35Du8zdhbApDUTg-nX1VEzSDJeP0htUC_bH_jN0T7cen04oA0i0Gs78x5s6HRhLRhTNxPmmfF-n3gkMtBGv9kySe7Bl8jilBUk4cnMD6sJ7g6WIbpnwIYNdI1o6QxitAH01C193zGoaKT726pa1cj2NncKSUx5QkY-iU78D_MLJlv2La6FLN3Iem7mb3MYZ_KWhcUJu-MsEvIRqZD_K3mO-FQyXYtDlJhNYm924HMQbXFjxRe6wCKCHCXvOYuJf2bg="
+    image: "/images/products/e91e2240c74aa20f.webp"
     url: "https://coupa.ng/cq6Rhj"
     note: "棉麻束口折疊籃，裝髒衣或玩具都行"
   - name: "SHIMOYAMA 樂高可疊式積木收納盒 5L"
     price: 166
-    image: "https://ads-partners.tw.coupang.com/image1/R73D8O_iS5IHlqEKR74u9aAxYUppunlJAm4UFLCkhnowqniTaujLf4Zqar51fa0qR0zV_YDpSYWb0bE2kXRZ0a0VfXzDOchCFy8mFJJCo3l_giieYKInp8ARLKvHYD4tBHF0N-jb6x5Pg9en0F8NRHAgT19EOvMz9evwrsq_v4e6x7Fuc9d3QsTWrHjG9cl8-Y7EKQwYfCMPdH1u2Hr9eEp5zHt31To4TS61Ptu2N9lG4jVmzpUSA7Z3ylYNFJwNsNN05445vR-zuAspSHUF35IGsBXff5Wzg5oxiVzdP7SVeZx4p3h5TBgw8c-N4r7AGvKEAwXNSARTcZ_6qNNa6lDhEA=="
+    image: "/images/products/173eba5fcd8b35d7.webp"
     url: "https://coupa.ng/cq6Rhk"
     note: "可疊式積木收納盒，分色收樂高"
 productsIntro: "文中提到的收納盒、標籤和衣物籃，可以從這裡看。"
