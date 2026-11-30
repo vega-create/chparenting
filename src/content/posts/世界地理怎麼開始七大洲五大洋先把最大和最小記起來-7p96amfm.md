@@ -4,8 +4,8 @@ description: "七大洲五大洋（不是五大洲七大洋）是哪七個洲、
 publishDate: 2026-10-02
 category: "kids-learning"
 tags: ["世界地理", "七大洲", "國小社會", "六年級社會", "五大洋", "免費練習題"]
-image: "/images/covers/pexels-8083738.jpg"
-imageAlt: "戴眼鏡的女孩抱著地球儀充氣球笑"
+image: "/images/covers/continents-oceans-cover.jpg"
+imageAlt: "七大洲五大洋地圖：七個洲各用不同顏色標示，太平洋置中，標出台灣位置與口訣"
 faq:
   - q: "幾大洲幾大洋？是七大洲五大洋，還是五大洲七大洋？"
     a: "七大洲、五大洋。洲是陸地：亞洲、歐洲、非洲、北美洲、南美洲、大洋洲、南極洲，共七個；洋是海：太平洋、大西洋、印度洋、南極海、北極海，共五個。「五大洲七大洋」是順序記反了，考試寫錯會扣分。"
