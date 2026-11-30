@@ -1,5 +1,5 @@
 ---
-title: "孩子英文聽力練不起來？國小三到六年級在家練聽力的免費做法"
+title: "兒童英文聽力怎麼練？國小三到六年級在家練聽力的免費做法，不用送補習班"
 description: "英文聽力練不起來，常常是「聽的東西太難、聽的方式不對」。分三到六年級講在家怎麼練、每天多久、用什麼免費資源，不用送補習班。"
 publishDate: 2026-09-12
 category: "kids-learning"
@@ -50,7 +50,7 @@ author: "薇佳媽媽"
 2. **看著文字再聽一次**，把剛才沒聽到的字圈起來。
 3. **再聽一次，不看字**——這次通常能聽到七成。
 
-三次聽同一段，比聽三段不同的有效得多。初級和中級單元裡的聽力題就是短對話，每個單元有好幾段，[中級單元](https://learn.chparenting.com/intermediate?utm_source=chparenting&utm_medium=article&utm_campaign=ie9ynidt)的對話會長一點、快一點，剛好接在初級後面。
+三次聽同一段，比聽三段不同的有效得多。[初級單元](https://learn.chparenting.com/elementary/unit/1?utm_source=chparenting&utm_medium=article&utm_campaign=ie9ynidt)和中級單元裡的聽力題就是短對話，每個單元有好幾段，[中級單元](https://learn.chparenting.com/intermediate?utm_source=chparenting&utm_medium=article&utm_campaign=ie9ynidt)的對話會長一點、快一點，剛好接在初級後面。
 
 ## 英文聽力每天 15 分鐘怎麼安排
 

@@ -1,6 +1,6 @@
 ---
-title: "為什麼 pants 要說 a pair of？英文裡永遠是複數的那幾個字"
-description: "pants、shoes、glasses 這些字英文永遠是複數，一件褲子要說 a pair of pants。孩子覺得奇怪很正常，因為中文沒有這種分法。講為什麼、怎麼記、考卷怎麼考。"
+title: "a pair of pants 為什麼要加 a pair of？英文永遠複數的九個字＋is／are 怎麼選"
+description: "英文永遠是複數的字，國小就九個：pants、shorts、jeans、shoes、socks、boots、glasses、sunglasses、scissors。說一件、一雙加 a pair of，動詞用 are。講為什麼、怎麼記、考卷怎麼考。"
 publishDate: 2026-10-23
 category: "kids-learning"
 tags: ["a pair of", "國小英文", "英文複數", "衣服英文", "GEPT初級", "免費英文練習"]

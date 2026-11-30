@@ -1,6 +1,6 @@
 ---
-title: "half past 是幾點？英文時間怎麼教，才不會和數學的時鐘打架"
-description: "英文時間是國小英文和數學同時在教的東西：數學教看時鐘、英文教 half past 和 quarter。兩邊沒接起來孩子會兩邊都卡。先整點、再半點、最後 quarter。"
+title: "half past 是幾點？half past three＝3:30，英文時間 o'clock／half past／quarter 對照表"
+description: "half past three 是 3 點半，half past 就是「過了半小時」；整點用 o'clock，一刻用 quarter past、quarter to。附 1:30 到 12:30 對照表，和數學時鐘怎麼接。"
 publishDate: 2026-10-16
 category: "kids-learning"
 tags: ["英文時間", "國小英文", "half past", "時間換算", "國小數學", "免費英文練習"]
@@ -112,6 +112,21 @@ quarter 是四分之一。一小時 60 分，四分之一是 15 分。
 日常作息與時間單元除了時間，還有一組作息動詞：get up、brush my teeth、have breakfast、go to school、go to bed。這些動詞和時間是配在一起考的：「I get up at half past six.」
 
 在家練的時候可以把兩個接起來：早上問「What time is it?」他答「It's half past six.」你接「What do you do at half past six?」他答「I get up.」一問一答，時間和動詞一起練，而且是真的在發生的事。
+
+## half past 對照表：1:30 到 12:30
+
+**half past 後面接「幾點」，意思就是那個整點過了 30 分。** 對照表貼在時鐘旁邊，孩子看一次就會：
+
+| 時間 | 英文 | 時間 | 英文 |
+|---|---|---|---|
+| 1:30 | half past one | 7:30 | half past seven |
+| 2:30 | half past two | 8:30 | half past eight |
+| 3:30 | half past three | 9:30 | half past nine |
+| 4:30 | half past four | 10:30 | half past ten |
+| 5:30 | half past five | 11:30 | half past eleven |
+| 6:30 | half past six | 12:30 | half past twelve |
+
+同一套邏輯：3:15 是 quarter past three（過了一刻），3:45 是 quarter to four（差一刻到四點）。考卷上常見的另一種寫法是 three thirty、three fifteen，直接唸數字，兩種都要認得。
 
 ## 延伸閱讀
 

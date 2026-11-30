@@ -1,6 +1,6 @@
 ---
-title: "日文的水曜日為什麼唸すい？孩子學日文星期和時間最容易卡的三個地方"
-description: "日文的星期用日月火水木金土，孩子看漢字懂意思，但水曜日的水唸すい；加上 4 時よじ、9 時くじ的特殊唸法，這一課有三個坑。附免費 N5 練習。"
+title: "水曜日是星期三：日文的水曜日為什麼唸すい？孩子學日文星期和時間最容易卡的三個地方"
+description: "水曜日＝星期三，唸すいようび。日文星期用日月火水木金土：月曜日一、火曜日二、水曜日三、木曜日四、金曜日五、土曜日六、日曜日日。看漢字懂意思但唸法不同，加上 4 時よじ、9 時くじ，這一課有三個坑。附免費 N5 練習。"
 publishDate: 2026-10-29
 category: "kids-learning"
 tags: ["日文星期", "兒童日文", "日文時間", "JLPT N5", "曜日", "免費日文練習"]
@@ -18,6 +18,8 @@ faq:
 author: "薇佳媽媽"
 ---
 
+**水曜日是星期三，唸すいようび。** 日文的星期一到星期日是：月曜日（げつようび）、火曜日（かようび）、水曜日（すいようび）、木曜日（もくようび）、金曜日（きんようび）、土曜日（どようび）、日曜日（にちようび）。
+
 日文星期是兒童日文裡一個很有趣的單元。孩子看到「水曜日」三個字，很開心：「我知道！水的日子！」
 
 然後他唸「みずようび」。錯了，是**すいようび**。
@@ -28,7 +30,7 @@ author: "薇佳媽媽"
 
 ## 日文星期的第一個坑：看得懂，唸不對
 
-[N5 時間與曜日單元](https://learn.chparenting.com/jlpt-n5?utm_source=chparenting&utm_medium=article&utm_campaign=gvqu3yv4)的老師的話寫得很清楚：**星期的唸法和漢字不同（如水曜日的水唸すい），而且 4 時是よじ、9 時是くじ，這些特殊唸法要特別記。**
+[N5 時間與曜日單元](https://learn.chparenting.com/jlpt-n5/unit/10?utm_source=chparenting&utm_medium=article&utm_campaign=gvqu3yv4)的老師的話寫得很清楚：**星期的唸法和漢字不同（如水曜日的水唸すい），而且 4 時是よじ、9 時是くじ，這些特殊唸法要特別記。**
 
 日文的七天是：日曜日、月曜日、火曜日、水曜日、木曜日、金曜日、土曜日。台灣孩子看到這七個漢字，意思全懂——日、月、火、水、木、金、土。**這是優勢，也是陷阱。**
 
@@ -106,7 +108,7 @@ N5 階段，分的變音先不用全記。先會「幾點」和「幾點半」�
 
 - **每天早上問「今天星期幾」**，用日文答。七天輪一輪，一週就會。牆上貼一張七曜的表，旁邊畫太陽月亮和五顆星。
 - **看時鐘報時**。指一個時間，用日文說。特別多指 4 點、7 點、9 點。
-- **用 [N5 時間與曜日單元](https://learn.chparenting.com/jlpt-n5?utm_source=chparenting&utm_medium=article&utm_campaign=gvqu3yv4)的發音**。每個星期和時間都可以按了聽，孩子跟著唸。すい、もく、きん這些音讀，聽了才會準。
+- **用 [N5 時間與曜日單元](https://learn.chparenting.com/jlpt-n5/unit/10?utm_source=chparenting&utm_medium=article&utm_campaign=gvqu3yv4)的發音**。每個星期和時間都可以按了聽，孩子跟著唸。すい、もく、きん這些音讀，聽了才會準。
 
 兩週左右，星期和整點會穩。分的部分可以再等等。
 
@@ -143,4 +145,4 @@ N5 階段，分的變音先不用全記。先會「幾點」和「幾點半」�
 
 ## 延伸閱讀
 
-日文數字的變音（300 是さんびゃく）跟「分」的變音是同一類的事，在[日文數字 300 為什麼唸さんびゃく？](/posts/日文數字300為什麼唸さんびゃく孩子學日文數字會遇到的三個變音-5lgruvxx/)；日文入門期其他常見的問題，在[國小生學兒童日文最常問的 5 個問題](/posts/日文的は為什麼唸wa國小生學兒童日文最常問的5個問題-ecv4miup/)。星期和時間在 [N5](https://learn.chparenting.com/jlpt-n5?utm_source=chparenting&utm_medium=article&utm_campaign=gvqu3yv4) 的時間與曜日單元，[N4](https://learn.chparenting.com/jlpt-n4?utm_source=chparenting&utm_medium=article&utm_campaign=gvqu3yv4) 會再加上「幾點到幾點」的句型。
+日文數字的變音（300 是さんびゃく）跟「分」的變音是同一類的事，在[日文數字 300 為什麼唸さんびゃく？](/posts/日文數字300為什麼唸さんびゃく孩子學日文數字會遇到的三個變音-5lgruvxx/)；日文入門期其他常見的問題，在[國小生學兒童日文最常問的 5 個問題](/posts/日文的は為什麼唸wa國小生學兒童日文最常問的5個問題-ecv4miup/)。星期和時間在 [N5](https://learn.chparenting.com/jlpt-n5/unit/10?utm_source=chparenting&utm_medium=article&utm_campaign=gvqu3yv4) 的時間與曜日單元，[N4](https://learn.chparenting.com/jlpt-n5/unit/10?utm_source=chparenting&utm_medium=article&utm_campaign=gvqu3yv4) 會再加上「幾點到幾點」的句型。
