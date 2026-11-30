@@ -71,7 +71,7 @@ author: "薇佳媽媽"
 | 第 9 到 12 天 | 混合題，每天 10 題 |
 | 第 13 天以後 | 請孩子當老師，講一遍給大人聽 |
 
-影片可以用教育部因材網或均一教育平台，練習題可以用 [learn 的國小數學練習](https://learn.chparenting.com/math?utm_source=chparenting&utm_medium=article&utm_campaign=q4m8t2xe)，依單元出題、錯了有解說。暑假版的整理在 [國小數學暑假怎麼複習](/posts/國小數學暑假怎麼複習分年級重點整理-f7q1s5/)，寒假整體安排可以參考 [寒假在家可以做什麼](/posts/寒假在家可以做什麼12個免費學習資源整理2027寒假版-w7k2r9pa/)。
+影片可以用教育部因材網或均一教育平台，練習題可以用 learn 的國小數學練習：[乘法表](https://learn.chparenting.com/math/times-table?utm_source=chparenting&utm_medium=article&utm_campaign=q4m8t2xe)、[分數](https://learn.chparenting.com/math/fractions?utm_source=chparenting&utm_medium=article&utm_campaign=q4m8t2xe)、[小數](https://learn.chparenting.com/math/decimals?utm_source=chparenting&utm_medium=article&utm_campaign=q4m8t2xe)、[應用題](https://learn.chparenting.com/math/word-problems?utm_source=chparenting&utm_medium=article&utm_campaign=q4m8t2xe)，依單元出題、錯了有解說。暑假版的整理在 [國小數學暑假怎麼複習](/posts/國小數學暑假怎麼複習分年級重點整理-f7q1s5/)，寒假整體安排可以參考 [寒假在家可以做什麼](/posts/寒假在家可以做什麼12個免費學習資源整理2027寒假版-w7k2r9pa/)。
 
 ## 不要做的三件事
 

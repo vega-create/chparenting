@@ -24,7 +24,7 @@ author: "薇佳媽媽"
 
 ## 日文形容詞的第一個坑：熱和冷各有兩個字
 
-[N5 天氣與季節單元](https://learn.chparenting.com/jlpt-n5?utm_source=chparenting&utm_medium=article&utm_campaign=l2mm14qa)的老師的話是這樣寫的：**暑い（熱）和厚い（厚）、寒い（冷）和冷たい（冰涼）容易搞混。暑い／寒い是形容天氣，冷たい是形容觸感。**
+[N5 天氣與季節單元](https://learn.chparenting.com/jlpt-n5/unit/9?utm_source=chparenting&utm_medium=article&utm_campaign=l2mm14qa)的老師的話是這樣寫的：**暑い（熱）和厚い（厚）、寒い（冷）和冷たい（冰涼）容易搞混。暑い／寒い是形容天氣，冷たい是形容觸感。**
 
 先把四個字排出來：
 
@@ -88,7 +88,7 @@ N5 的建議是**先記名詞形**：赤、白、黒、青、緑、黄色。要�
 
 - **摸東西說溫度**：摸茶杯說熱い、摸冰塊說冷たい、開門感覺天氣說暑い或寒い。每天幾次，一週就分得開。
 - **看顏色說名詞形**：紅色的東西說赤、白色的說白。家裡到處都是顏色，隨時可以問。
-- **聽發音**：[N5 單元](https://learn.chparenting.com/jlpt-n5?utm_source=chparenting&utm_medium=article&utm_campaign=l2mm14qa)的天氣與季節、服裝與顏色都有發音。つめたい的四個音要唸清楚，孩子常吞掉中間的め。
+- **聽發音**：[N5 單元](https://learn.chparenting.com/jlpt-n5/unit/9?utm_source=chparenting&utm_medium=article&utm_campaign=l2mm14qa)的天氣與季節、服裝與顏色都有發音。つめたい的四個音要唸清楚，孩子常吞掉中間的め。
 
 ## 日文形容詞和中文形容詞，位置一樣
 

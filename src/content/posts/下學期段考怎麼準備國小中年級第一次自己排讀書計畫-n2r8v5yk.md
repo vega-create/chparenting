@@ -54,7 +54,7 @@ author: "薇佳媽媽"
 
 **社會、自然**：先看課本的粗體字和圖表，再用「考自己」的方式：遮住答案，自己說出來。
 
-練習題也可以用教育部因材網，或 [learn 的國小數學練習](https://learn.chparenting.com/math?utm_source=chparenting&utm_medium=article&utm_campaign=n2r8v5yk)。
+練習題也可以用教育部因材網，或 learn 的[應用題](https://learn.chparenting.com/math/word-problems?utm_source=chparenting&utm_medium=article&utm_campaign=n2r8v5yk)、[分數](https://learn.chparenting.com/math/fractions?utm_source=chparenting&utm_medium=article&utm_campaign=n2r8v5yk)練習，國語的[成語練習](https://learn.chparenting.com/chinese-lang/middle/idioms?utm_source=chparenting&utm_medium=article&utm_campaign=n2r8v5yk)。
 
 ## 第四步：考完一定要訂正
 

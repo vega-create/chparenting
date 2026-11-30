@@ -133,3 +133,5 @@ author: "薇佳媽媽"
 - [教育部全球資訊網](https://www.edu.tw/)
 - [教育部國民及學前教育署](https://www.k12ea.gov.tw/)
 - [兒福聯盟](https://www.children.org.tw/)
+
+寒假作業卡最久的通常是數學應用題和國語的成語造句，可以用 learn 的[應用題練習](https://learn.chparenting.com/math/word-problems?utm_source=chparenting&utm_medium=article&utm_campaign=k9b4f6tr)和[成語練習](https://learn.chparenting.com/chinese-lang/middle/idioms?utm_source=chparenting&utm_medium=article&utm_campaign=k9b4f6tr)各補 10 分鐘，不用註冊。
