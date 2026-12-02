@@ -24,7 +24,7 @@ author: "薇佳媽媽"
 
 這篇整理了 5 個我實際用過、覺得對國小生有效的免費資源，家長不需要懂英文教學，孩子也可以自己操作。
 
-## 1. learn.chparenting.com｜GEPT 題庫練習
+## 1. [親子多元學習平台｜GEPT 題庫練習](https://learn.chparenting.com/elementary/unit/1?utm_source=chparenting&utm_medium=article&utm_campaign=bk3mx9tz)
 
 如果孩子目標是備考全民英檢，或者只是想系統性地練英文，**[learn.chparenting.com/elementary/unit/1](https://learn.chparenting.com/elementary/unit/1?utm_source=chparenting&utm_medium=article&utm_campaign=bk3mx9tz)（想先知道孩子現在大概幾分，先做一次[初級模擬測驗](https://learn.chparenting.com/elementary/mock-test?utm_source=chparenting&utm_medium=article&utm_campaign=bk3mx9tz)） 的 GEPT 初級題庫是我目前找到最完整的免費中文界面練習平台**。
 
@@ -64,7 +64,7 @@ BBC 有免費的兒童英文學習資源，內容包含短片、故事、遊戲�
 
 不需要每個都用，選 1-2 個固定下來比較重要。我自己的做法是：
 
-平日用 **learn.chparenting.com** 做 GEPT 練習（15 分鐘），睡前放 10 分鐘英文兒歌當睡前儀式。週末再用 Quizlet 複習那週學過的單字，大概 10 分鐘。
+平日用 **[learn.chparenting.com](https://learn.chparenting.com?utm_source=chparenting&utm_medium=article&utm_campaign=bk3mx9tz)** 做 GEPT 練習（15 分鐘），睡前放 10 分鐘英文兒歌當睡前儀式。週末再用 Quizlet 複習那週學過的單字，大概 10 分鐘。
 
 **一天加起來不超過 30 分鐘，但持續三個月，進步非常明顯。**
 
