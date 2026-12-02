@@ -1,6 +1,6 @@
 ---
 /**
- * 文章內商品卡（酷澎分潤）
+ * 文章內商品卡（聯盟分潤：酷澎、或通路王＝「品牌官網」）
  * 由文章 frontmatter 的 products[] 驅動：
  *   products:
  *     - name: "商品名"
@@ -11,9 +11,11 @@
  *   productsTitle: "自訂標題（可省略）"
  *   productsIntro: "自訂開頭一句（可省略）"
  */
-interface Product { name: string; url: string; price?: number; image?: string; note?: string }
+interface Product { name: string; url: string; price?: number; image?: string; note?: string; shop?: string; cta?: string }
 interface Props { products?: Product[]; title?: string; intro?: string }
 const { products = [], title = '文中提到的用品', intro } = Astro.props;
+const shops = [...new Set(products.map((p) => p.shop || '酷澎'))];
+const shopText = shops.join('、');
 // price 是抓取當天的快照，不會自動更新 → 不顯示在頁面上，避免讀者看到過期價格（欄位保留，之後有自動更新再打開）
 ---
 {products.length > 0 && (
@@ -21,7 +23,7 @@ const { products = [], title = '文中提到的用品', intro } = Astro.props;
     <h2 class="text-lg md:text-xl font-bold text-warmgray-800 mt-0 mb-1 flex items-center gap-2">
       <span aria-hidden="true">🛒</span>{title}
     </h2>
-    <p class="text-sm text-warmgray-600 mt-0 mb-4">{intro ?? '想直接看價格或規格，可以從這裡到酷澎看看。'}</p>
+    <p class="text-sm text-warmgray-600 mt-0 mb-4">{intro ?? `想直接看價格或規格，可以從這裡到${shopText}看看。`}</p>
     <ul class="list-none p-0 m-0 grid gap-3 sm:grid-cols-2">
       {products.map((p) => (
         <li class="m-0 p-0">
@@ -33,13 +35,13 @@ const { products = [], title = '文中提到的用品', intro } = Astro.props;
               <span class="block text-[15px] font-semibold text-warmgray-800 leading-snug line-clamp-2">{p.name}</span>
               {p.note && <span class="block text-xs text-warmgray-500 mt-1 leading-relaxed">{p.note}</span>}
               <span class="flex items-center justify-end gap-2 mt-2">
-                <span class="text-xs font-semibold text-white bg-peach-500 rounded-full px-3 py-1">到酷澎看看 ↗</span>
+                <span class="text-xs font-semibold text-white bg-peach-500 rounded-full px-3 py-1">{p.cta ?? `到${p.shop || '酷澎'}看看`} ↗</span>
               </span>
             </span>
           </a>
         </li>
       ))}
     </ul>
-    <p class="text-[11px] text-warmgray-400 mt-3 mb-0 leading-relaxed">我可能會從合作夥伴的活動中收取佣金。以上為酷澎分潤連結，透過連結購買不會增加您的費用，但能支持我們持續提供免費內容。價格與庫存以酷澎頁面為準。</p>
+    <p class="text-[11px] text-warmgray-400 mt-3 mb-0 leading-relaxed">我可能會從合作夥伴的活動中收取佣金。以上為合作通路（{shopText}）的分潤連結，透過連結購買或索取不會增加您的費用，但能支持我們持續提供免費內容。價格與庫存以各頁面為準。</p>
   </section>
 )}

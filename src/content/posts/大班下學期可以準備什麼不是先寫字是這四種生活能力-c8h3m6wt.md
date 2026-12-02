@@ -30,7 +30,12 @@ products:
     image: "/images/products/715e52afe5004477.webp"
     url: "https://coupa.ng/cq6RiO"
     note: "歌林超大螢幕計時器，便宜耐用"
-productsIntro: "練「時間感」用的計時器，孩子看得懂的視覺款比較好用。"
+  - name: "康軒學習雜誌 免費試讀本（學前／初階／進階版）"
+    url: "https://dreamstore.info/r/45b1ffa1c2b5ebd3eaa0335aa67e5130?uid=kxc8h3m6wt"
+    shop: "品牌官網"
+    cta: "免費索取試讀"
+    note: "填資料就能免費拿一期試讀，學前版 3～6 歲、初階版低中年級、進階版中高年級以上"
+productsIntro: "練「時間感」用的計時器，孩子看得懂的視覺款比較好用；想開始固定閱讀的話，康軒學前版可以免費索取一期試讀。"
 ---
 
 孩子明年 9 月要上小一，很多家長在大班下學期開始緊張：要不要先學注音？要不要先練寫字？
