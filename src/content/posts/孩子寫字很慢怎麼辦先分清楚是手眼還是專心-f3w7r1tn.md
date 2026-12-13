@@ -75,7 +75,7 @@ author: "薇佳媽媽"
 
 ## 寫字不用只靠作業簿
 
-可以用 [learn 的生字練習](https://learn.chparenting.com/chinese-lang/lower/characters?utm_source=chparenting&utm_medium=article&utm_campaign=f3w7r1tn) 先認字、再寫字。低年級寫字先求筆順和結構正確，速度會隨著練習慢慢跟上。
+可以用 [learn 的生字練習](https://learn.chparenting.com/chinese-lang/lower/characters) 先認字、再寫字。低年級寫字先求筆順和結構正確，速度會隨著練習慢慢跟上。
 
 注音和英文拼音的學習可以看 [注音學不好跟英文拼音會打架嗎](/posts/注音學不好跟英文拼音會打架嗎低年級同時學兩套拼音的觀察-9k2wjnzs/)，開學初期的適應可以參考 [開學第一週的崩潰時刻](/posts/開學第一週的崩潰時刻一位媽媽的真實紀錄-m4x8z7/)，入學前的準備在 [升小一注音數學英文哪個要先準備](/posts/升小一注音數學英文哪個要先準備順序建議-l3w7y6/)。
 

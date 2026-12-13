@@ -58,7 +58,7 @@ author: "薇佳媽媽"
 - 存了多少、存在哪裡
 - 花了多少、買了什麼
 
-孩子看得到紀錄，就知道錢沒有消失。這也是記帳的第一課，做法可以看 [用暑假紅包教孩子記帳](/posts/用暑假紅包教孩子記帳兒童理財第一步-h9s3u8/)，或 [learn 的零用錢預算練習](https://learn.chparenting.com/finance/allowance-budget?utm_source=chparenting&utm_medium=article&utm_campaign=v3j8n2lq)。
+孩子看得到紀錄，就知道錢沒有消失。這也是記帳的第一課，做法可以看 [用暑假紅包教孩子記帳](/posts/用暑假紅包教孩子記帳兒童理財第一步-h9s3u8/)，或 [learn 的零用錢預算練習](https://learn.chparenting.com/finance/allowance-budget)。
 
 ## 和孩子講錢，不用講大道理
 

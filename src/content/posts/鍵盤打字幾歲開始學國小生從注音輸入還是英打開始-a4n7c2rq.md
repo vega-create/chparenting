@@ -62,7 +62,7 @@ author: "薇佳媽媽"
 3. **第 3 週**：加上下排
 4. **之後**：打簡單的英文單字，再進到注音輸入
 
-用遊戲練最容易持續。[learn 的打字遊戲](https://learn.chparenting.com/typing-game/keyboard?utm_source=chparenting&utm_medium=article&utm_campaign=a4n7c2rq) 會從基本位置開始，一排一排加上去。
+用遊戲練最容易持續。[learn 的打字遊戲](https://learn.chparenting.com/typing-game/keyboard) 會從基本位置開始，一排一排加上去。
 
 ## 注意用眼時間
 

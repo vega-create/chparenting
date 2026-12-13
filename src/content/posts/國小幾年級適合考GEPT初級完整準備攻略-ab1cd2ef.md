@@ -36,12 +36,12 @@ GEPT 全民英檢，以前感覺是國中、高中的事。但現在越來越多
 
 | 想練什麼 | 直接開始 |
 |---|---|
-| 初級題庫：20 個主題單元 | [開始練習](https://learn.chparenting.com/elementary?utm_source=chparenting&utm_medium=article&utm_campaign=ab1cd2ef) |
-| 先試一個單元（單字＋聽力） | [開始練習](https://learn.chparenting.com/elementary/unit/1?utm_source=chparenting&utm_medium=article&utm_campaign=ab1cd2ef) |
-| 模擬測驗：看看現在的程度 | [開始練習](https://learn.chparenting.com/elementary/mock-test?utm_source=chparenting&utm_medium=article&utm_campaign=ab1cd2ef) |
-| 口說練習（可錄音） | [開始練習](https://learn.chparenting.com/elementary/speaking?utm_source=chparenting&utm_medium=article&utm_campaign=ab1cd2ef) |
-| 寫作練習 | [開始練習](https://learn.chparenting.com/elementary/writing?utm_source=chparenting&utm_medium=article&utm_campaign=ab1cd2ef) |
-| 單字遊戲 | [開始練習](https://learn.chparenting.com/elementary/game?utm_source=chparenting&utm_medium=article&utm_campaign=ab1cd2ef) |
+| 初級題庫：20 個主題單元 | [開始練習](https://learn.chparenting.com/elementary) |
+| 先試一個單元（單字＋聽力） | [開始練習](https://learn.chparenting.com/elementary/unit/1) |
+| 模擬測驗：看看現在的程度 | [開始練習](https://learn.chparenting.com/elementary/mock-test) |
+| 口說練習（可錄音） | [開始練習](https://learn.chparenting.com/elementary/speaking) |
+| 寫作練習 | [開始練習](https://learn.chparenting.com/elementary/writing) |
+| 單字遊戲 | [開始練習](https://learn.chparenting.com/elementary/game) |
 
 ## GEPT 初級到底考什麼？難不難？
 
@@ -106,15 +106,15 @@ GEPT 初級（Elementary）對應的是國中畢業的英文程度（CEFR A2）�
 
 **可以。初級聽讀全部是選擇題，考的是 LTTC 公布的初級字表和日常生活情境，不補習、在家用免費題庫就能準備。** 關鍵不在教材多，在三件事：先熟題型、再盤點單字、最後用模擬測驗看分數。
 
-- **第一個月：熟題型。** 先做一次[模擬測驗](https://learn.chparenting.com/elementary/mock-test?utm_source=chparenting&utm_medium=article&utm_campaign=ab1cd2ef)，知道聽力 30 題、閱讀 30 題長什麼樣，聽力每題只播一次。題型細節在[全民英檢初級題型有哪些](/posts/全民英檢初級題型有哪些聽力閱讀寫作口說題數與時間-m8r3xv6t/)。
-- **第二、三個月：照單元補單字。** [learn 的初級 20 個單元](https://learn.chparenting.com/elementary?utm_source=chparenting&utm_medium=article&utm_campaign=ab1cd2ef)是照字表主題分的，每天一個單元 15 分鐘，答錯的字才背。單字量和背法在[全民英檢初級單字量要多少](/posts/全民英檢初級單字量要多少2000字怎麼背從哪裡開始-c5n9hd2j/)。
+- **第一個月：熟題型。** 先做一次[模擬測驗](https://learn.chparenting.com/elementary/mock-test)，知道聽力 30 題、閱讀 30 題長什麼樣，聽力每題只播一次。題型細節在[全民英檢初級題型有哪些](/posts/全民英檢初級題型有哪些聽力閱讀寫作口說題數與時間-m8r3xv6t/)。
+- **第二、三個月：照單元補單字。** [learn 的初級 20 個單元](https://learn.chparenting.com/elementary)是照字表主題分的，每天一個單元 15 分鐘，答錯的字才背。單字量和背法在[全民英檢初級單字量要多少](/posts/全民英檢初級單字量要多少2000字怎麼背從哪裡開始-c5n9hd2j/)。
 - **考前兩週：只做模擬和錯題。** 聽力、閱讀分開看分數，弱的那科守住 72 分這條線（[通過標準怎麼算](/posts/全民英檢初級通過標準是幾分初試複試一張表看懂-k2p7wq4e/)）。
 
-自學比較難的是說寫，尤其口說要對著機器講、嗶聲後不能空白，這部分可以用 [learn 的口說練習](https://learn.chparenting.com/elementary/speaking?utm_source=chparenting&utm_medium=article&utm_campaign=ab1cd2ef)錄音自己聽。國小生多半是先自學過聽讀，再花半年到一年練說寫。
+自學比較難的是說寫，尤其口說要對著機器講、嗶聲後不能空白，這部分可以用 [learn 的口說練習](https://learn.chparenting.com/elementary/speaking)錄音自己聽。國小生多半是先自學過聽讀，再花半年到一年練說寫。
 
 ## 接下來：怎麼準備？
 
-2026 年初級聽讀最後一場是 11/7（報名延長到 9/16），完整場次、報名費與 2027 日程更新都在 [learn 的考試資訊頁](https://learn.chparenting.com/exam-info?utm_source=chparenting&utm_medium=article&utm_campaign=ab1cd2ef)。
+2026 年初級聽讀最後一場是 11/7（報名延長到 9/16），完整場次、報名費與 2027 日程更新都在 [learn 的考試資訊頁](https://learn.chparenting.com/exam-info)。
 
 判斷完「該不該考、什麼時候考」之後，下一步就是「怎麼準備」。下篇文章我整理了：
 
@@ -127,4 +127,4 @@ GEPT 初級（Elementary）對應的是國中畢業的英文程度（CEFR A2）�
 
 主題群的其他文章：[初級題型有哪些、各幾題幾分鐘](/posts/全民英檢初級題型有哪些聽力閱讀寫作口說題數與時間-m8r3xv6t/)、[初級單字量要多少、從哪裡開始](/posts/全民英檢初級單字量要多少2000字怎麼背從哪裡開始-c5n9hd2j/)、[2027 年場次與報名時間](/posts/全民英檢初級2027年場次與報名時間國小生要報哪一場怎麼排準備進度-v7q4tb8s/)。
 
-如果想先讓孩子試試 GEPT 初級題型，可以到 [learn.chparenting.com](https://learn.chparenting.com/elementary?utm_source=chparenting&utm_medium=article&utm_campaign=ab1cd2ef) 玩幾題看看。孩子如果做得有趣，備考就已經成功一半了。
+如果想先讓孩子試試 GEPT 初級題型，可以到 [learn.chparenting.com](https://learn.chparenting.com/elementary) 玩幾題看看。孩子如果做得有趣，備考就已經成功一半了。

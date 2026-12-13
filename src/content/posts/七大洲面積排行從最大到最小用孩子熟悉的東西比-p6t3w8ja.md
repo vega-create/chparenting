@@ -66,7 +66,7 @@ author: "薇佳媽媽"
 2. **猜猜我是誰**：大人說記號（「這裡有袋鼠」），孩子說洲名和排名。
 3. **地圖貼紙**：在牆上的世界地圖貼上數字 1 到 7。
 
-[learn 的世界地理練習](https://learn.chparenting.com/history-geo/world/world-geography?utm_source=chparenting&utm_medium=article&utm_campaign=p6t3w8ja) 有題目可以接著練。台灣地理的記法可以看 [從我們住的地方往外畫的地圖法](/posts/台灣地理怎麼記從我們住的地方往外畫的地圖法-f9zd13g4/)，社會科的整體讀法在 [國小社會科怎麼讀](/posts/國小社會科怎麼讀台灣歷史地理背不起來的3個原因-tbpi3c0u/)。
+[learn 的世界地理練習](https://learn.chparenting.com/history-geo/world/world-geography) 有題目可以接著練。台灣地理的記法可以看 [從我們住的地方往外畫的地圖法](/posts/台灣地理怎麼記從我們住的地方往外畫的地圖法-f9zd13g4/)，社會科的整體讀法在 [國小社會科怎麼讀](/posts/國小社會科怎麼讀台灣歷史地理背不起來的3個原因-tbpi3c0u/)。
 
 ## 用孩子熟悉的東西比大小
 

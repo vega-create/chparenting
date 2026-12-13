@@ -86,16 +86,16 @@ author: "薇佳媽媽"
 
 評分看兩個面向，各佔一半：「發音、語調和流利度」和「文法、字彙的正確性和適切性」。
 
-國小生第一次考口說，最常見的狀況不是不會講，是**聽到「嗶」聲就空白**。所以在家練的重點是形式：讓孩子習慣「聽到提示音、開口、講完一句」這個節奏。[learn 的初級口說練習](https://learn.chparenting.com/elementary/speaking?utm_source=chparenting&utm_medium=article&utm_campaign=m8r3xv6t)就是照這三種題型做的，可以錄音讓孩子自己聽。
+國小生第一次考口說，最常見的狀況不是不會講，是**聽到「嗶」聲就空白**。所以在家練的重點是形式：讓孩子習慣「聽到提示音、開口、講完一句」這個節奏。[learn 的初級口說練習](https://learn.chparenting.com/elementary/speaking)就是照這三種題型做的，可以錄音讓孩子自己聽。
 
 ## 四科的題型，各自在家怎麼練
 
 | 科目 | 練的重點 | 免費練習 |
 |---|---|---|
-| 聽力 | 每天 15 分鐘，先看選項再聽 | [初級單元聽力](https://learn.chparenting.com/elementary/unit/1?utm_source=chparenting&utm_medium=article&utm_campaign=m8r3xv6t) |
-| 閱讀 | 計時做整份，練時間分配 | [模擬測驗](https://learn.chparenting.com/elementary/mock-test?utm_source=chparenting&utm_medium=article&utm_campaign=m8r3xv6t) |
-| 寫作 | 從句子重組開始，再練四句一段 | [寫作練習](https://learn.chparenting.com/elementary/writing?utm_source=chparenting&utm_medium=article&utm_campaign=m8r3xv6t) |
-| 口說 | 錄音、聽自己、嗶聲後不空白 | [口說練習](https://learn.chparenting.com/elementary/speaking?utm_source=chparenting&utm_medium=article&utm_campaign=m8r3xv6t) |
+| 聽力 | 每天 15 分鐘，先看選項再聽 | [初級單元聽力](https://learn.chparenting.com/elementary/unit/1) |
+| 閱讀 | 計時做整份，練時間分配 | [模擬測驗](https://learn.chparenting.com/elementary/mock-test) |
+| 寫作 | 從句子重組開始，再練四句一段 | [寫作練習](https://learn.chparenting.com/elementary/writing) |
+| 口說 | 錄音、聽自己、嗶聲後不空白 | [口說練習](https://learn.chparenting.com/elementary/speaking) |
 
 初試的聽力和閱讀是一起考的，複試的寫作和口說是另一天。兩階段怎麼排、中間隔多久，在[初級聽讀和說寫差在哪](/posts/全民英檢初級聽讀和說寫差在哪先考初試再考複試國小生的節奏怎麼排-dtelvje5/)。
 

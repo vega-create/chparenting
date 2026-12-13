@@ -67,7 +67,7 @@ NOAA 的說明裡提到，歷史上被命名的海洋有四個：
 2. **看氣象新聞**：颱風常常從太平洋來，讓孩子在地圖上找颱風的位置。
 3. **畫一張海洋地圖**：用五種顏色塗五大洋，邊界畫不準沒關係，重點是說得出名字。
 
-[learn 的世界地理練習](https://learn.chparenting.com/history-geo/world/world-geography?utm_source=chparenting&utm_medium=article&utm_campaign=m5d2q7ns) 可以接著做題目確認。
+[learn 的世界地理練習](https://learn.chparenting.com/history-geo/world/world-geography) 可以接著做題目確認。
 
 ## 常見的三個疑問
 

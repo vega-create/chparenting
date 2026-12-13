@@ -60,7 +60,7 @@ author: "薇佳媽媽"
 
 **檢查三件事**：句首大寫、句尾標點、動詞時態。這三件事在單句寫作很容易被扣到 1 分。
 
-[learn 的初級寫作練習](https://learn.chparenting.com/elementary/writing?utm_source=chparenting&utm_medium=article&utm_campaign=r8c5k1wm) 可以在家練題型。
+[learn 的初級寫作練習](https://learn.chparenting.com/elementary/writing) 可以在家練題型。
 
 ## 口說在家怎麼練
 
@@ -76,7 +76,7 @@ author: "薇佳媽媽"
 
 複誦看起來是背，其實要先聽懂意思才記得住。平常可以搭配聽力練習一起做。
 
-[learn 的初級口說練習](https://learn.chparenting.com/elementary/speaking?utm_source=chparenting&utm_medium=article&utm_campaign=r8c5k1wm) 可以錄音回放。
+[learn 的初級口說練習](https://learn.chparenting.com/elementary/speaking) 可以錄音回放。
 
 ## 寒假到 3 月的節奏
 

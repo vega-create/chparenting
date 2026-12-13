@@ -98,7 +98,7 @@ productsIntro: "練「時間感」用的計時器，孩子看得懂的視覺款�
 - 玩押韻、找相同開頭聲音的遊戲
 - 數生活裡的東西：樓梯、車子、餅乾
 
-想讓孩子先熟悉注音的聲音，可以用 [learn 的注音練習](https://learn.chparenting.com/chinese-lang/lower/zhuyin?utm_source=chparenting&utm_medium=article&utm_campaign=c8h3m6wt) 玩一玩，不用要求寫。
+想讓孩子先熟悉注音的聲音，可以用 [learn 的注音練習](https://learn.chparenting.com/chinese-lang/lower/zhuyin) 玩一玩，不用要求寫。
 
 升小一的更多討論可以看 [升小一暑假銜接班該不該上](/posts/升小一暑假銜接班該不該上媽媽3個觀察-b2m9k4/)、[升小一注音數學英文哪個要先準備](/posts/升小一注音數學英文哪個要先準備順序建議-l3w7y6/)，以及開學要準備的 [國小新生開學文具、心理、學習完整清單](/posts/國小新生開學要準備什麼文具心理學習完整清單-k2v6x4/)。
 

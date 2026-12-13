@@ -30,7 +30,7 @@ author: "薇佳媽媽"
 - 每個字母的「名字」和「聲音」分得清楚（例如 B 唸作 bee，發的是 /b/ 的聲音）
 - 能把聲音拼起來，例如 c-a-t 變成 cat
 
-這部分用歌謠和遊戲練最有效。[learn 的初級英文第一單元](https://learn.chparenting.com/elementary/unit/1?utm_source=chparenting&utm_medium=article&utm_campaign=j7d2x8vf) 有單字和聽力，可以邊聽邊點。
+這部分用歌謠和遊戲練最有效。[learn 的初級英文第一單元](https://learn.chparenting.com/elementary/unit/1) 有單字和聽力，可以邊聽邊點。
 
 ## 第二件事：每天聽一點
 
@@ -50,7 +50,7 @@ author: "薇佳媽媽"
 - 玩「我說你指」：大人說 red，孩子指紅色的東西
 - 玩單字配對遊戲
 
-[learn 的單字遊戲](https://learn.chparenting.com/elementary/game?utm_source=chparenting&utm_medium=article&utm_campaign=j7d2x8vf) 可以讓孩子自己玩。
+[learn 的單字遊戲](https://learn.chparenting.com/elementary/game) 可以讓孩子自己玩。
 
 ## 不需要急著補的部分
 

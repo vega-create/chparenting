@@ -63,7 +63,7 @@ author: "薇佳媽媽"
 
 不用一次學很多。一週一個成語：週一聽故事、週三造自己的句子、週五換情境。一學期下來就是十幾個「會用」的成語。
 
-[learn 的成語練習](https://learn.chparenting.com/chinese-lang/idiom-practice?utm_source=chparenting&utm_medium=article&utm_campaign=w2h5n9qe) 可以練意思和用法。過年前後也可以搭配節慶聊吉祥話，參考 [春聯為什麼要貼](/posts/春聯為什麼要貼元宵為什麼叫小過年台灣節慶怎麼教才不只是放假-lnoqvwx6/)。
+[learn 的成語練習](https://learn.chparenting.com/chinese-lang/idiom-practice) 可以練意思和用法。過年前後也可以搭配節慶聊吉祥話，參考 [春聯為什麼要貼](/posts/春聯為什麼要貼元宵為什麼叫小過年台灣節慶怎麼教才不只是放假-lnoqvwx6/)。
 
 ## 常見的成語誤用
 
