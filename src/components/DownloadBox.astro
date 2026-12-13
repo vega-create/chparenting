@@ -1,0 +1,32 @@
+---
+/**
+ * 文章內的免費下載框。哪篇文章顯示哪份 PDF 由 src/data/downloads.ts 的 posts 決定。
+ * 連結帶 data-download，Analytics 可用 GA4 內建的 file_download 事件看下載數。
+ */
+import { downloadsForPath } from '../data/downloads';
+const items = downloadsForPath(Astro.url.pathname);
+---
+{items.length > 0 && (
+  <section class="google-anno-skip not-prose my-8 rounded-2xl border border-sage-300 bg-sage-50 p-4 md:p-5" aria-label="免費下載">
+    <div class="text-[15px] font-bold text-warmgray-800 mb-3">免費下載：印出來就能用</div>
+    <ul class="list-none p-0 m-0 space-y-3">
+      {items.map((d) => (
+        <li class="m-0 p-0 flex gap-4 items-start bg-white border border-warmgray-200 rounded-xl p-3">
+          <a href={`/downloads/${d.id}.pdf`} target="_blank" rel="noopener" class="shrink-0" data-download={d.id} aria-hidden="true" tabindex="-1">
+            <img src={`/images/downloads/${d.id}.jpg`} alt="" width="84" height="119" loading="lazy" class="w-[84px] h-[119px] object-cover object-top rounded-md border border-warmgray-200 m-0" />
+          </a>
+          <div class="min-w-0 flex-1">
+            <div class="text-[16px] font-bold text-warmgray-800 leading-snug">{d.title}</div>
+            <p class="text-sm text-warmgray-600 leading-relaxed m-0 mt-1">{d.desc}</p>
+            <p class="text-xs text-warmgray-500 m-0 mt-1">PDF・A4・{d.pages} 頁・黑白可印</p>
+            <div class="flex flex-wrap items-center gap-x-4 gap-y-2 mt-2.5">
+              <a href={`/downloads/${d.id}.pdf`} target="_blank" rel="noopener" data-download={d.id} class="inline-flex items-center text-sm font-bold text-white bg-peach-500 hover:bg-peach-600 rounded-full px-4 py-1.5 no-underline transition-colors">下載 PDF</a>
+              <a href={d.learn.url} class="text-sm font-semibold text-peach-700 hover:text-peach-800 underline underline-offset-2">{d.learn.label} →</a>
+            </div>
+          </div>
+        </li>
+      ))}
+    </ul>
+    <p class="text-xs text-warmgray-500 m-0 mt-3">老師與家長可自由列印、在課堂上使用。<a href="/downloads/" class="text-peach-700 underline underline-offset-2">看全部免費下載</a></p>
+  </section>
+)}

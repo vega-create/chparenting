@@ -9,6 +9,7 @@ import AdSense from '../components/AdSense.astro';
 import { siteConfig } from '../site.config';
 import ShareButtons from '../components/ShareButtons.astro';
 import ProductPicks from '../components/ProductPicks.astro';
+import DownloadBox from '../components/DownloadBox.astro';
 
 interface Props {
   frontmatter: {
@@ -153,6 +154,9 @@ if (faq && faq.length > 0) {
                 </ol>
               </details>
             )}
+
+            <!-- 免費下載框（只在 data/downloads.ts 有對應這篇文章時出現） -->
+            <DownloadBox />
 
             <!-- Ad: Top -->
             <AdSense slot="top" format="horizontal" />
