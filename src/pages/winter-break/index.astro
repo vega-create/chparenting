@@ -1,0 +1,121 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BreadcrumbSchema from '../../components/BreadcrumbSchema.astro';
+import { getCollection } from 'astro:content';
+import { downloads } from '../../data/downloads';
+import { stages, teacherDownloads, WINTER } from '../../data/winter-break';
+
+// 只列已上線的文章；排程中的到上線日自動出現（網站每天重建）
+const now = new Date();
+const live = await getCollection('posts', ({ data }) => !data.draft && new Date(data.publishDate) <= now);
+const postFor = (code: string) => live.find((p) => p.slug.endsWith('-' + code));
+const dl = (id: string) => downloads.find((d) => d.id === id);
+const shortTitle = (t: string) => t.split(/[：:｜]/)[0];
+
+// 今天落在哪一段（以台灣時間的日期字串比較）
+const today = new Date(now.getTime() + 8 * 3600 * 1000).toISOString().slice(0, 10);
+const current = stages.find((s) => today >= s.from && today <= s.to)?.id;
+const dayMs = 86400000;
+const daysTo = (d: string) => Math.round((Date.parse(d) - Date.parse(today)) / dayMs);
+const countdown = today < WINTER.start
+  ? `離寒假還有 ${daysTo(WINTER.start)} 天`
+  : today <= WINTER.end
+    ? `寒假第 ${daysTo(WINTER.start) * -1 + 1} 天，離開學還有 ${daysTo(WINTER.backToSchool)} 天`
+    : '寒假已結束，2/11 開學';
+
+const title = '2027 寒假專區：1/21～2/10 計畫表、寒假作業、春節、開學收心一次看';
+const description = '115 學年度國中小寒假 2027/1/21～2/10 共 21 天，春節 2/4～2/10，2/11 開學。依放假前、寒假前兩週、春節、開學前四個階段，整理計畫表、寒假作業倒推表、紅包記帳表等免費 PDF、對應文章和線上練習。';
+---
+
+<BaseLayout title={title} description={description} image="/images/covers/winter-break-2027-dates.jpg">
+  <BreadcrumbSchema items={[{ name: '首頁', url: '/' }, { name: '2027 寒假專區' }]} />
+  <div class="max-w-4xl mx-auto px-4 pt-6 pb-14">
+    <nav class="google-anno-skip text-sm text-warmgray-500 mb-5" aria-label="breadcrumb">
+      <a href="/" class="hover:text-peach-600">首頁</a><span class="mx-2 text-warmgray-300">›</span><span class="text-warmgray-400">2027 寒假專區</span>
+    </nav>
+
+    <h1 class="text-[26px] md:text-[34px] font-black text-warmgray-800 leading-[1.3] m-0 mb-3">2027 寒假專區</h1>
+    <p class="text-[16px] leading-[1.85] text-warmgray-700 m-0 mb-5"><strong>2027 年國中小寒假是 1 月 21 日（四）到 2 月 10 日（三），共 21 天；春節連假 2 月 4 日到 10 日，2 月 11 日（四）開學。</strong>這一頁把寒假會用到的計畫表、學習單和文章照時間排好，老師和家長都可以直接印。各縣市與各校日期以學校公告為準。</p>
+
+    <!-- 三個日期 -->
+    <ul class="google-anno-skip list-none p-0 m-0 mb-3 grid grid-cols-3 gap-2.5 sm:gap-4 text-center">
+      <li class="bg-white border border-warmgray-200 rounded-2xl px-2 py-3.5"><span class="block text-xs sm:text-sm text-warmgray-500">寒假開始</span><span class="block text-[19px] sm:text-2xl font-black text-warmgray-800">1/21<span class="text-sm font-bold">（四）</span></span></li>
+      <li class="bg-white border border-warmgray-200 rounded-2xl px-2 py-3.5"><span class="block text-xs sm:text-sm text-warmgray-500">春節連假</span><span class="block text-[17px] sm:text-2xl font-black text-warmgray-800 whitespace-nowrap">2/4～2/10</span></li>
+      <li class="bg-white border border-warmgray-200 rounded-2xl px-2 py-3.5"><span class="block text-xs sm:text-sm text-warmgray-500">開學</span><span class="block text-[19px] sm:text-2xl font-black text-warmgray-800">2/11<span class="text-sm font-bold">（四）</span></span></li>
+    </ul>
+    <p class="google-anno-skip text-sm text-peach-700 font-bold m-0 mb-6">{countdown}</p>
+
+    <!-- 階段導覽 -->
+    <nav class="google-anno-skip flex flex-wrap gap-2 mb-9" aria-label="寒假四個階段">
+      {stages.map((s) => (
+        <a href={`#${s.id}`} class={`inline-flex items-center min-h-[44px] px-4 rounded-full border text-[15px] font-bold no-underline transition-colors ${s.id === current ? 'bg-peach-500 border-peach-500 text-white' : 'bg-white border-warmgray-200 text-warmgray-700 hover:border-peach-400'}`}>{s.name}{s.id === current && <span class="ml-1.5 text-xs font-normal">現在</span>}</a>
+      ))}
+      <a href="#teachers" class="inline-flex items-center min-h-[44px] px-4 rounded-full border border-warmgray-200 bg-white text-[15px] font-bold text-warmgray-700 hover:border-peach-400 no-underline">老師用</a>
+    </nav>
+
+    {stages.map((s, i) => {
+      const posts = s.posts.map(postFor).filter(Boolean);
+      const dls = s.downloads.map(dl).filter(Boolean);
+      return (
+        <section id={s.id} class="mb-11 scroll-mt-24">
+          <h2 class="text-xl md:text-[22px] font-bold text-warmgray-800 border-l-4 border-peach-400 pl-3 mb-1">{i + 1}. {s.name}<span class="ml-2 text-[15px] font-normal text-warmgray-500">{s.dates}</span></h2>
+          <p class="text-[15px] leading-[1.85] text-warmgray-700 m-0 mb-4">{s.lead}</p>
+
+          {dls.length > 0 && (
+            <ul class="list-none p-0 m-0 mb-4 grid gap-3 md:grid-cols-2">
+              {dls.map((d) => (
+                <li class="google-anno-skip m-0 flex gap-3.5 items-start bg-white border border-warmgray-200 rounded-2xl p-3.5">
+                  <a href={`/downloads/${d.id}.pdf`} target="_blank" rel="noopener" data-download={d.id} class="shrink-0" aria-hidden="true" tabindex="-1">
+                    <img src={`/images/downloads/${d.id}.jpg`} alt="" width="72" height="102" loading="lazy" class="w-[72px] h-[102px] object-cover object-top rounded-md border border-warmgray-200" />
+                  </a>
+                  <div class="min-w-0 flex-1">
+                    <h3 class="text-[15px] font-bold text-warmgray-800 leading-snug m-0">{d.title}</h3>
+                    <p class="text-[13px] text-warmgray-600 leading-relaxed m-0 mt-1">{d.desc}</p>
+                    <a href={`/downloads/${d.id}.pdf`} target="_blank" rel="noopener" data-download={d.id} class="inline-flex items-center mt-2 text-sm font-bold text-white bg-peach-500 hover:bg-peach-600 rounded-full px-4 py-1.5 no-underline transition-colors">下載 PDF</a>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          )}
+
+          <div class="grid gap-4 md:grid-cols-2">
+            {posts.length > 0 && (
+              <div>
+                <h3 class="text-[15px] font-bold text-warmgray-800 m-0 mb-1.5">這段時間看的文章</h3>
+                <ul class="m-0 pl-5 text-[15px] leading-[1.8]">
+                  {posts.map((p) => <li><a href={`/posts/${p.slug}/`} class="text-peach-700 underline underline-offset-2">{shortTitle(p.data.title)}</a></li>)}
+                </ul>
+              </div>
+            )}
+            <div>
+              <h3 class="text-[15px] font-bold text-warmgray-800 m-0 mb-1.5">免費線上練習</h3>
+              <ul class="m-0 pl-5 text-[15px] leading-[1.8]">
+                {s.learn.map((l) => <li><a href={l.url} class="text-peach-700 underline underline-offset-2">{l.label}</a></li>)}
+                {s.tools?.map((t) => <li><a href={t.url} class="text-peach-700 underline underline-offset-2">{t.label}</a></li>)}
+              </ul>
+            </div>
+          </div>
+        </section>
+      );
+    })}
+
+    <section id="teachers" class="mb-10 scroll-mt-24 bg-sage-50 border border-sage-300 rounded-2xl p-5">
+      <h2 class="text-lg md:text-xl font-bold text-warmgray-800 m-0 mb-1.5">老師用：可以直接印給全班的</h2>
+      <p class="text-[15px] leading-[1.85] text-warmgray-700 m-0 mb-3">導師、安親班和補習班老師可以自由列印、影印，放假前發給全班或貼在聯絡簿。都是 A4、黑白可印。</p>
+      <ul class="m-0 pl-5 text-[15px] leading-[1.9]">
+        {teacherDownloads.map(dl).filter(Boolean).map((d) => (
+          <li><a href={`/downloads/${d.id}.pdf`} target="_blank" rel="noopener" data-download={d.id} class="text-peach-700 underline underline-offset-2">{d.title}</a><span class="text-warmgray-500 text-sm">（{d.pages} 頁）</span></li>
+        ))}
+      </ul>
+      <p class="text-sm m-0 mt-3"><a href="/downloads/" class="text-peach-700 underline underline-offset-2">看全部免費下載</a></p>
+    </section>
+
+    <section class="bg-warmgray-100/60 border border-warmgray-200 rounded-2xl p-5">
+      <h2 class="text-lg font-bold text-warmgray-800 m-0 mb-2">日期來源</h2>
+      <ul class="m-0 pl-5 text-[15px] leading-[1.85] text-warmgray-700">
+        <li>寒假與開學日：依 115 學年度行事曆（<a href="https://news.tvbs.com.tw/life/4011852" target="_blank" rel="noopener" class="text-peach-700 underline underline-offset-2">TVBS 新聞網整理</a>、<a href="https://www.nownews.com/news/6870729" target="_blank" rel="noopener" class="text-peach-700 underline underline-offset-2">NOWnews 整理</a>）。各縣市與各校實際日期以學校公告為準。</li>
+        <li>春節連假：依行政院人事行政總處<a href="https://www.dgpa.gov.tw/informationlist?uid=30" target="_blank" rel="noopener" class="text-peach-700 underline underline-offset-2">116 年政府行政機關辦公日曆表</a>。</li>
+      </ul>
+    </section>
+  </div>
+</BaseLayout>

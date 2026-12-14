@@ -10,6 +10,7 @@ import { siteConfig } from '../site.config';
 import ShareButtons from '../components/ShareButtons.astro';
 import ProductPicks from '../components/ProductPicks.astro';
 import DownloadBox from '../components/DownloadBox.astro';
+import WinterBreakLink from '../components/WinterBreakLink.astro';
 
 interface Props {
   frontmatter: {
@@ -165,6 +166,9 @@ if (faq && faq.length > 0) {
             <div class="prose-warm post-prose">
               <slot />
             </div>
+
+            <!-- 寒假相關文章：文末回寒假專區 -->
+            <WinterBreakLink />
 
             <!-- 商品卡（酷澎分潤，只在 frontmatter 有 products 時出現） -->
             <ProductPicks products={products} title={productsTitle} intro={productsIntro} />

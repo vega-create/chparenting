@@ -29,7 +29,7 @@ export const downloads: Download[] = [
     title: '2027 寒假 21 天學習計畫表＋每日作息表',
     desc: '1/21～2/10 每天一列，做完打勾；第 2 頁是可以貼冰箱的作息表。',
     pages: 2, audience: '國小家長、安親班', group: '寒假與開學',
-    posts: ['h4w8nc2p', 'k9b4f6tr', 'w7k2r9pa', 'q4m8t2xe'],
+    posts: ['h4w8nc2p', 'w7k2r9pa', 'q4m8t2xe', 'd8t3w6yn'],
     learn: { label: '國小數學分主題線上練習', url: 'https://learn.chparenting.com/math' },
   },
   {
@@ -63,6 +63,31 @@ export const downloads: Download[] = [
     pages: 3, audience: '音樂老師、學琴的孩子', group: '音樂',
     posts: ['7n2h39t7', 'j1btt4m2'],
     learn: { label: '樂理線上練習', url: 'https://learn.chparenting.com/music' },
+  },
+  {
+    id: 'winter-homework-7-day-countdown',
+    title: '寒假作業一週倒推表（列清單、分每天、留一天檢查）',
+    desc: '先列出還剩哪些作業，再把份量分到 6 天，第 7 天只檢查；附開學前一天收尾清單。',
+    pages: 1, audience: '國小家長、導師、安親班', group: '寒假與開學',
+    posts: ['k9b4f6tr'],
+    learn: { label: '數學應用題線上練習', url: 'https://learn.chparenting.com/math/word-problems' },
+    tool: { label: '待辦事項優先排序', url: '/tools/priority/' },
+  },
+  {
+    id: 'red-envelope-money-record',
+    title: '我的紅包記帳表（存、花、分享三份）',
+    desc: '收到誰的紅包、分成三份各多少、每次花錢記一筆，一個月後一起看。',
+    pages: 1, audience: '國小家長', group: '寒假與開學',
+    posts: ['v3j8n2lq'],
+    learn: { label: '零用錢預算線上練習', url: 'https://learn.chparenting.com/finance/allowance-budget' },
+  },
+  {
+    id: 'winter-break-screen-time-agreement-2027',
+    title: '寒假 3C 使用約定表（親子一起簽名）',
+    desc: '用什麼、用多久、幾點以後不用，數字由你們家自己填；附 21 天打勾格。',
+    pages: 1, audience: '國小家長', group: '寒假與開學',
+    posts: ['w7k2r9pa'],
+    learn: { label: '教育桌遊（數獨、記憶、邏輯）', url: 'https://learn.chparenting.com/board-games' },
   },
 ];
 

@@ -1,0 +1,10 @@
+---
+/** 寒假相關文章文末的「回寒假專區」連結。哪些文章顯示由 src/data/winter-break.ts 決定。 */
+import { isWinterPost } from '../data/winter-break';
+const show = isWinterPost(Astro.url.pathname);
+---
+{show && (
+  <aside class="google-anno-skip not-prose mt-8 rounded-2xl border border-peach-200 bg-peach-50 px-5 py-4">
+    <p class="text-[15px] leading-[1.8] text-warmgray-700 m-0">這篇收在 <a href="/winter-break/" class="font-bold text-peach-700 underline underline-offset-2">2027 寒假專區</a>：放假前、寒假前兩週、春節、開學前，每一段要用的計畫表、學習單和文章都排在同一頁。</p>
+  </aside>
+)}

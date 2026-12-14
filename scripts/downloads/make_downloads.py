@@ -269,6 +269,82 @@ def music():
     return p1 + p2 + p3
 
 
+# ---------- 7. 寒假作業一週倒推表 ----------
+def homework_countdown():
+    more = '線上補應用題：learn.chparenting.com/math'
+    lst = ''.join('<tr><td style="height:7.6mm"></td><td></td><td class="c">簡單　中　難</td><td class="c"><span class="box"></span>要　<span class="box"></span>不用</td></tr>' for _ in range(5))
+    days = ''
+    for i in range(1, 8):
+        if i == 7:
+            days += ('<tr class="gray"><td class="c" style="height:9.5mm"><b>7</b></td><td></td>'
+                     '<td colspan="3"><b>只檢查，不排新作業：</b><span class="box"></span>每項都完成　<span class="box"></span>名字座號寫了　<span class="box"></span>該簽名的簽了</td>'
+                     '<td class="c"><span class="box" style="margin:0"></span></td></tr>')
+        else:
+            days += f'<tr><td class="c" style="height:9.5mm"><b>{i}</b></td><td></td><td></td><td></td><td></td><td class="c"><span class="box" style="margin:0"></span></td></tr>'
+    bag = ['每一本作業都寫上名字、班級、座號', '需要家長簽名的地方都簽了', '作業按科目放好，放進書包', '聯絡簿、鉛筆盒、水壺都準備好', '隔天要穿的衣服放在固定位置', '鬧鐘設好，前一晚早點睡']
+    bl = ''.join(f'<div style="margin:0 0 2.2mm"><span class="box"></span>{b}</div>' for b in bag)
+    return page('<h1>寒假作業一週倒推表</h1>'
+                '<p class="name">姓名：<span class="line"></span>　開學日：<span class="line" style="min-width:22mm"></span>　離開學還有 <span class="line" style="min-width:12mm"></span> 天</p>'
+                '<p class="hint">先不要寫，把作業全部攤在桌上列清單，再把份量分到每一天。最後一天留給檢查。請孩子自己填。</p>'
+                '<h2 style="margin-top:2mm">第一步：還剩哪些作業</h2>'
+                '<table><tr><th>作業</th><th style="width:34mm">剩多少頁／篇</th><th style="width:38mm">難度（自己圈）</th><th style="width:40mm">需要大人幫忙嗎</th></tr>'
+                f'{lst}</table>'
+                '<h2>第二步：倒推每天的份量</h2>'
+                '<p class="hint" style="margin-bottom:2mm">算法：剩下的頁數 ÷ 可以用的天數（總天數減 1）。例：數學 12 頁 ÷ 6 天 ＝ 每天 2 頁。</p>'
+                '<table><tr><th style="width:11mm">天</th><th style="width:26mm">日期</th><th>數學</th><th>國語</th><th>其他（心得、日記、美勞）</th><th style="width:15mm">做完</th></tr>'
+                f'{days}</table>'
+                f'<h2>開學前一天：收尾清單</h2><div style="column-count:2;column-gap:10mm">{bl}</div>'
+                '<div class="tip"><b>每天同一個時間開始</b>，先做 15 分鐘再休息。真的做不完，讓孩子自己跟老師說明，不要代寫。</div>', more)
+
+
+# ---------- 8. 紅包記帳表 ----------
+def red_envelope():
+    more = '零用錢預算線上練習：learn.chparenting.com/finance/allowance-budget'
+    got = ''.join('<tr><td style="height:7.6mm"></td><td></td><td></td><td></td></tr>' for _ in range(5))
+    jar = lambda t, d: (f'<div style="flex:1;border:1.3px solid #111;border-radius:3mm;padding:3mm 3.5mm;height:33mm"><b style="font-size:12.5pt">{t}</b>'
+                        f'<div style="font-size:9.5pt;color:#333">{d}</div><div style="margin-top:6mm">＿＿＿＿＿＿ 元</div></div>')
+    spend = ''.join('<tr><td style="height:7.6mm"></td><td></td><td></td><td class="c"><span class="box"></span>需要　<span class="box"></span>想要</td><td></td></tr>' for _ in range(7))
+    return page('<h1>我的紅包記帳表</h1>'
+                '<p class="name">姓名：<span class="line"></span>　<span class="line" style="min-width:16mm"></span> 年過年</p>'
+                '<p class="hint">和爸爸媽媽一起填。錢記下來，就知道它去了哪裡。</p>'
+                '<h2 style="margin-top:2mm">① 我收到的紅包</h2>'
+                '<table><tr><th>誰給的</th><th style="width:30mm">多少錢</th><th>誰給的</th><th style="width:30mm">多少錢</th></tr>'
+                f'{got}<tr><td colspan="3" style="text-align:right"><b>全部加起來</b></td><td></td></tr></table>'
+                '<h2>② 分成三份（比例自己決定）</h2>'
+                f'<div style="display:flex;gap:5mm">{jar("存起來", "短期不動。我想存到：")}{jar("可以花", "寒假或平常的小零用")}{jar("想分享", "買禮物給家人、捐出去")}</div>'
+                '<p class="hint" style="margin-top:2.5mm">大人代管：＿＿＿＿＿＿ 元　存在：＿＿＿＿＿＿＿＿＿　用途：＿＿＿＿＿＿＿＿＿＿＿＿</p>'
+                '<h2>③ 每次花錢記一筆</h2>'
+                '<table><tr><th style="width:22mm">日期</th><th>買了什麼</th><th style="width:24mm">多少錢</th><th style="width:44mm">這是需要還是想要</th><th style="width:26mm">還剩多少</th></tr>'
+                f'{spend}</table>'
+                '<div class="tip"><b>一個月後一起看：</b>有沒有後悔買的東西？＿＿＿＿＿＿＿＿＿＿＿　下次想怎麼分？＿＿＿＿＿＿＿＿＿＿＿</div>', more)
+
+
+# ---------- 9. 寒假 3C 使用約定表 ----------
+def screen_agreement():
+    more = '教育桌遊：learn.chparenting.com/board-games'
+    rule = lambda t: f'<tr><td style="height:12mm;width:86mm"><b>{t}</b></td><td></td></tr>'
+    rules = (rule('可以用哪些（平板、手機、電視、電動）') + rule('平常日每天可以用多久') + rule('春節（2/4～2/10）每天可以用多久')
+             + rule('幾點以後不用') + rule('一定要先做完的事（例：今天的 40 分鐘）') + rule('不能用的地方（例：餐桌、床上）')
+             + rule('時間到了，誰提醒、怎麼收'))
+    week = ''.join(f'<tr><td class="c" style="height:8.6mm">第 {w} 週</td>' + ''.join('<td class="c"><span class="box" style="margin:0"></span></td>' for _ in range(7)) + '</tr>'
+                   for w in (1, 2, 3))
+    return page('<h1>寒假 3C 使用約定表</h1>'
+                '<p class="name">2027 寒假 1/21（四）～2/10（三）　貼在客廳或冰箱上</p>'
+                '<p class="hint">放假第一天全家坐下來一起填。數字由你們家自己決定，寫下來、兩邊都簽名，寒假中就照這張走。</p>'
+                f'<table>{rules}</table>'
+                '<h2>說好的事</h2>'
+                '<div style="margin:0 0 2.4mm"><span class="box"></span>有做到約定的那一天，在下面的格子打勾。</div>'
+                '<div style="margin:0 0 2.4mm"><span class="box"></span>沒做到的時候，我們說好：<span class="line" style="min-width:104mm"></span></div>'
+                '<div style="margin:0 0 2.4mm"><span class="box"></span>大人也有約定（例：吃飯時不看手機）：<span class="line" style="min-width:84mm"></span></div>'
+                '<div style="margin:0 0 2.4mm"><span class="box"></span>想改約定，可以在每週日晚上提出來一起討論。</div>'
+                '<h2>每天有沒有做到</h2>'
+                '<table><tr><th style="width:22mm"></th><th>四</th><th>五</th><th>六</th><th>日</th><th>一</th><th>二</th><th>三</th></tr>'
+                f'{week}</table>'
+                '<p class="hint" style="margin-top:2mm;font-size:9.5pt">第 1 週 1/21～1/27　第 2 週 1/28～2/3　第 3 週 2/4～2/10（春節）</p>'
+                '<p style="margin-top:7mm">孩子簽名：<span class="line" style="min-width:42mm"></span>　　大人簽名：<span class="line" style="min-width:42mm"></span>　　日期：<span class="line"></span></p>'
+                '<div class="tip">不知道不看螢幕要做什麼？先列三件不用螢幕也想做的事：<br>① ＿＿＿＿＿＿＿＿＿＿　② ＿＿＿＿＿＿＿＿＿＿　③ ＿＿＿＿＿＿＿＿＿＿</div>', more)
+
+
 ITEMS = {
     'continents-oceans-worksheet': continents,
     'winter-break-21-day-plan-2027': winter,
@@ -276,6 +352,9 @@ ITEMS = {
     'gept-elementary-10-day-sprint-2027-01': gept,
     'music-staff-paper-note-practice': music,
     'english-dictation-sheet-20': lambda: gept('dictation'),
+    'winter-homework-7-day-countdown': homework_countdown,
+    'red-envelope-money-record': red_envelope,
+    'winter-break-screen-time-agreement-2027': screen_agreement,
 }
 
 
