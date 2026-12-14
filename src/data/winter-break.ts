@@ -35,8 +35,8 @@ export const stages: Stage[] = [
   {
     id: 'first', name: '寒假前兩週', dates: '1/21（四）～2/3（三）', from: '2027-01-21', to: '2027-02-03',
     lead: '真正能安靜讀書的 14 天。每天 40 分鐘，只補上學期最弱的那一兩個單元，寒假作業在這兩週寫完。',
-    posts: ['q4m8t2xe', 'j7d2x8vf', 'i0t4v9'],
-    downloads: ['english-dictation-sheet-20', 'continents-oceans-worksheet'],
+    posts: ['q4m8t2xe', 't5m9b2gx', 'j7d2x8vf', 'i0t4v9'],
+    downloads: ['winter-break-life-bingo-2027', 'english-dictation-sheet-20', 'continents-oceans-worksheet'],
     learn: [
       { label: '國小數學分主題練習', url: 'https://learn.chparenting.com/math' },
       { label: '九九乘法練習', url: 'https://learn.chparenting.com/math/times-table' },
@@ -48,7 +48,7 @@ export const stages: Stage[] = [
     id: 'cny', name: '春節', dates: '2/4（四）～2/10（三）', from: '2027-02-04', to: '2027-02-10',
     lead: '不中斷、不加量：每天 10 題就好。紅包和年節習俗本身就是很好的教材。',
     posts: ['v3j8n2lq', 'lnoqvwx6', 'xsh4l8hb', 'g4x7c2mb'],
-    downloads: ['red-envelope-money-record'],
+    downloads: ['red-envelope-money-record', 'lunar-new-year-worksheet'],
     learn: [
       { label: '零用錢預算練習', url: 'https://learn.chparenting.com/finance/allowance-budget' },
       { label: '台灣節慶與文化', url: 'https://learn.chparenting.com/history-geo/taiwan/taiwan-culture' },
@@ -69,7 +69,7 @@ export const stages: Stage[] = [
 
 // 適合老師印給全班的下載
 export const teacherDownloads = [
-  'winter-break-21-day-plan-2027', 'winter-homework-7-day-countdown',
+  'winter-break-life-bingo-2027', 'winter-break-21-day-plan-2027', 'winter-homework-7-day-countdown', 'lunar-new-year-worksheet',
   'continents-oceans-worksheet', 'english-dictation-sheet-20', 'music-staff-paper-note-practice',
 ];
 

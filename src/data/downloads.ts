@@ -89,6 +89,22 @@ export const downloads: Download[] = [
     posts: ['w7k2r9pa'],
     learn: { label: '教育桌遊（數獨、記憶、邏輯）', url: 'https://learn.chparenting.com/board-games' },
   },
+  {
+    id: 'winter-break-life-bingo-2027',
+    title: '寒假生活賓果（25 格，全班可用）',
+    desc: '閱讀、家事、運動、學習、春節各幾格，做完一格請家人簽名，連成幾條線由老師決定。',
+    pages: 1, audience: '導師、安親班、家長', group: '寒假與開學',
+    posts: ['t5m9b2gx'],
+    learn: { label: '賓果格子裡的練習題（九九乘法、英文單字、數獨）', url: 'https://learn.chparenting.com/' },
+  },
+  {
+    id: 'lunar-new-year-worksheet',
+    title: '春節學習單：春聯、元宵和十二生肖（附解答）',
+    desc: '習俗和意義連連看、十二生肖填空、元宵填填看、寫自己的春聯和願望；第 2 頁解答。',
+    pages: 2, audience: '國小社會科、導師與家長', group: '寒假與開學',
+    posts: ['lnoqvwx6'],
+    learn: { label: '台灣節慶與文化線上 10 題', url: 'https://learn.chparenting.com/history-geo/taiwan/taiwan-culture' },
+  },
 ];
 
 export const downloadsForPath = (pathname: string): Download[] => {

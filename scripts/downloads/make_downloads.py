@@ -345,6 +345,69 @@ def screen_agreement():
                 '<div class="tip">不知道不看螢幕要做什麼？先列三件不用螢幕也想做的事：<br>① ＿＿＿＿＿＿＿＿＿＿　② ＿＿＿＿＿＿＿＿＿＿　③ ＿＿＿＿＿＿＿＿＿＿</div>', more)
 
 
+# ---------- 10. 寒假生活賓果 ----------
+BINGO = ['讀完一本書，跟家人說書裡的一件事', '自己整理書包和書桌', '跳繩或跑步 15 分鐘', '背熟一排九九乘法（或做 10 題計算）', '幫忙洗一次碗',
+         '寫一張卡片給家人或老師', '早上 8 點前起床，連續 3 天', '學 5 個新的英文單字，寫下來', '一整天不碰手機和平板', '幫忙準備一道菜',
+         '到圖書館或書店看書 30 分鐘', '到公園或戶外走 30 分鐘', '我自己想做的一件事：', '畫一張寒假裡印象最深的畫面', '自己摺衣服、收衣服',
+         '問長輩一個小時候過年的故事', '幫忙大掃除（擦窗戶或拖地）', '寫一則日記（5 句以上）', '玩一次桌遊或數獨', '查一個節慶習俗的由來，講給家人聽',
+         '把壓歲錢記下來：收到多少、怎麼分', '連續 5 天晚上 10 點前睡覺', '教家人一件我在學校學到的事', '運動流汗 20 分鐘', '寒假作業在 2/3 前寫完']
+
+
+def bingo():
+    more = '線上練習題：learn.chparenting.com'
+    assert len(BINGO) == 25
+    cells = ''
+    for r in range(5):
+        cells += '<tr>' + ''.join(
+            f'<td style="width:20%;height:34mm;vertical-align:top;padding:2.2mm 2.4mm;font-size:10.5pt;line-height:1.45;{"background:#f0f0f0;" if r * 5 + c == 12 else ""}">'
+            f'<div style="height:23.5mm">{BINGO[r * 5 + c]}</div>'
+            f'<div style="font-size:8pt;color:#555;border-top:1px dotted #888;padding-top:.8mm">完成日　　／　　簽名</div></td>' for c in range(5)) + '</tr>'
+    return page('<h1>寒假生活賓果</h1>'
+                '<p class="name">班級：<span class="line" style="min-width:20mm"></span>　座號：<span class="line" style="min-width:12mm"></span>　姓名：<span class="line"></span>　我的目標：連成 <span class="line" style="min-width:10mm"></span> 條線</p>'
+                '<p class="hint">2027 寒假 1/21～2/10。做完一格寫上日期、請家人簽名。直、橫、斜連成一條線就算一條，做哪幾格自己選。</p>'
+                f'<table style="table-layout:fixed">{cells}</table>'
+                '<div class="cols" style="margin-top:4mm"><div class="tip" style="margin-top:0"><b>我連成了</b> ＿＿＿ 條線　<b>最喜歡的一格：</b>＿＿＿＿＿＿＿＿</div>'
+                '<div class="tip" style="margin-top:0;flex:0 0 62mm"><b>家長簽名：</b></div></div>'
+                '<p class="hint" style="margin-top:2.5mm;font-size:9pt">給老師：條數可以依年級調整，例如低年級 2 條、中年級 3 條、高年級 4 條；中間灰色那格讓孩子自己填。</p>', more)
+
+
+# ---------- 11. 春節學習單 ----------
+ZOD = '鼠牛虎兔龍蛇馬羊猴雞狗豬'
+MATCH = [('春聯貼在門口', '祈求新的一年平安順利'), ('「福」字倒著貼', '「福倒了」聽起來像「福到了」'), ('元宵節吃湯圓', '圓圓的，代表團圓'),
+         ('在天燈上寫字', '把願望寫上去，放上天空'), ('元宵節又叫小過年', '它是過年的最後一天')]
+MATCH_RIGHT = [3, 0, 4, 1, 2]   # 右欄的排列（指向 MATCH 的意義）
+
+
+def cny(answers=False):
+    more = '台灣節慶線上 10 題：learn.chparenting.com/history-geo'
+    letters = 'ABCDE'
+    left = ''.join(f'<div style="margin:0 0 3.4mm">（　{letters[MATCH_RIGHT.index(i)] if answers else "　"}　）{i + 1}. {MATCH[i][0]}</div>' for i in range(5))
+    right = ''.join(f'<div style="margin:0 0 3.4mm">{letters[k]}. {MATCH[j][1]}</div>' for k, j in enumerate(MATCH_RIGHT))
+    blanks = {1, 3, 5, 7, 8, 10}
+    zod = ''.join(f'<td class="c" style="height:11mm;font-size:14pt;{"color:#c00;font-weight:700;" if (answers and i in blanks) else ""}">{"" if (i in blanks and not answers) else ZOD[i]}</td>' for i in range(12))
+    num = ''.join(f'<th>{i + 1}</th>' for i in range(12))
+    a = (lambda t: f'<b style="color:#c00">{t}</b>') if answers else (lambda t: '＿＿＿＿＿')
+    fill = [f'元宵節是農曆正月 {a("十五")} 日。', f'元宵節的三個習俗：吃 {a("湯圓")}、賞 {a("花燈")}、猜 {a("燈謎")}。',
+            f'有名的天燈節在新北市 {a("平溪")} 區。', f'2027 年的農曆新年（2 月 6 日）開始是生肖 {a("羊")} 年，前一年是 {a("馬")} 年。']
+    fl = ''.join(f'<li>{x}</li>' for x in fill)
+    title = '春節學習單　解答' if answers else '春節學習單：春聯、元宵和十二生肖'
+    tail = ('<div class="tip"><b>第四大題</b>沒有標準答案。吉祥話例：平安、健康、學業進步、闔家團圓、心想事成。</div>' if answers else
+            '<h2>四、我的春聯和願望</h2>'
+            '<div class="cols"><div style="flex:0 0 46mm"><div style="width:27mm;height:27mm;border:2px solid #111;transform:rotate(45deg);margin:7mm auto 0"></div>'
+            '<p class="hint" style="text-align:center;margin-top:8mm;font-size:9.5pt">寫一個字（例：福、春）</p></div>'
+            '<div><p style="margin:1mm 0 3mm">我想寫的吉祥話（四個字）：<span class="line" style="min-width:52mm"></span></p>'
+            '<p style="margin:0 0 3mm">我想貼在：<span class="line" style="min-width:40mm"></span>　因為：<span class="line" style="min-width:38mm"></span></p>'
+            '<p style="margin:0 0 3mm">如果放天燈，我會寫的願望：</p><p style="margin:0 0 3mm"><span class="line" style="min-width:118mm"></span></p>'
+            '<p style="margin:0"><span class="line" style="min-width:118mm"></span></p></div></div>')
+    return page(f'<h1>{title}</h1>' + ('' if answers else NAME) +
+                '<h2 style="margin-top:2mm">一、連連看：習俗和它的意思</h2><p class="hint" style="margin-bottom:2mm">把右邊的代號填進左邊的括號。</p>'
+                f'<div class="cols"><div>{left}</div><div>{right}</div></div>'
+                '<h2>二、十二生肖排排看</h2><p class="hint" style="margin-bottom:2mm">把空格裡的生肖填上去。</p>'
+                f'<table><tr>{num}</tr><tr>{zod}</tr></table>'
+                f'<p style="margin:3mm 0 0">我的生肖是 ＿＿＿＿，家人的生肖：＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿</p>'
+                f'<h2>三、填填看</h2><ol class="q">{fl}</ol>' + tail, more)
+
+
 ITEMS = {
     'continents-oceans-worksheet': continents,
     'winter-break-21-day-plan-2027': winter,
@@ -352,6 +415,8 @@ ITEMS = {
     'gept-elementary-10-day-sprint-2027-01': gept,
     'music-staff-paper-note-practice': music,
     'english-dictation-sheet-20': lambda: gept('dictation'),
+    'winter-break-life-bingo-2027': bingo,
+    'lunar-new-year-worksheet': lambda: cny() + cny(True),
     'winter-homework-7-day-countdown': homework_countdown,
     'red-envelope-money-record': red_envelope,
     'winter-break-screen-time-agreement-2027': screen_agreement,
