@@ -72,11 +72,11 @@ Quizlet 的「配對」模式，是把單字和意思打亂，限時把它們連
 
 如果想搭配紙本教材一起練，以下幾本很適合國小生用來準備 GEPT 初級單字：
 
-- [怪物講師 GEPT 初級「單字」+「文法」+模擬試題套書](https://www.books.com.tw/exep/assp.php/vegalin1029/products/0010996262?utm_source=vegalin1029&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202603) — 單字和文法搭配模擬試題，還有教學影片，自學最推
-- [學霸 GEPT 初級單字+片語+文法](https://www.books.com.tw/exep/assp.php/vegalin1029/products/0011044477?utm_source=vegalin1029&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202603) — 高命中率重點整理，背起來就去考
-- [全民英檢初級模擬試題（增訂五版）](https://www.books.com.tw/exep/assp.php/vegalin1029/products/0011012357?utm_source=vegalin1029&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202603) — 寫模擬試題也是複習單字的好方式
+- [史上最強 NEW GEPT 全民英檢初級單字＋文法](https://coupa.ng/crVrOR) — 單字和文法一本搞定，附文法教學影片和 App，自學最推
+- [學霸 GEPT 全民英檢初級單字＋片語＋文法](https://coupa.ng/crVrOS) — 高命中率重點整理，背起來就去考
+- [全新 GEPT 新制全民英檢初級 聽力＆閱讀題庫大全（10 回）](https://coupa.ng/crVrOT) — 寫模擬試題也是複習單字的好方式，附線上音檔
 
-> *以上為博客來聯盟行銷連結，透過連結購買不會增加費用，但能幫助我們持續提供免費內容！*
+> *我可能會從合作夥伴的活動中收取佣金。以上為酷澎分潤連結，透過連結購買不會增加費用，但能幫助我們持續提供免費內容！*
 
 ## 結語
 

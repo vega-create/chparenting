@@ -80,15 +80,15 @@ author: "薇佳媽媽"
 除了線上資源，搭配紙本教材練習效果更好。以下是幾本口碑不錯的 GEPT 初級備考書，適合國小高年級和國中生使用：
 
 📖 **單字文法類：**
-- [怪物講師教學團隊的 GEPT 全民英檢初級「單字」+「文法」+模擬試題套書](https://www.books.com.tw/exep/assp.php/vegalin1029/products/0010996262?utm_source=vegalin1029&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202603) — 單字、文法、模擬試題一次包辦，附 VRP 虛擬點讀筆和教學影片，很適合自學
-- [學霸 GEPT 全民英檢初級單字+片語+文法](https://www.books.com.tw/exep/assp.php/vegalin1029/products/0011044477?utm_source=vegalin1029&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202603) — 高命中率整理，目標考一次就過關，附 VRP 虛擬點讀筆
+- [史上最強 NEW GEPT 全民英檢初級單字＋文法](https://coupa.ng/crVrOR) — 單字、文法一次包辦，附文法教學影片和 App，很適合自學
+- [學霸 GEPT 全民英檢初級單字＋片語＋文法](https://coupa.ng/crVrOS) — 高命中率整理，目標考一次就過關，附 VRP 虛擬點讀筆
 
 📖 **模擬試題類：**
-- [NEW GEPT 新制全民英檢初級 初試／複試題庫大全](https://www.books.com.tw/exep/assp.php/vegalin1029/products/0010930644?utm_source=vegalin1029&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202603) — 初試複試都有，題量充足，附 MP3 和線上音檔
-- [闖關！新制全民英檢初級必考試題（六回精選）](https://www.books.com.tw/exep/assp.php/vegalin1029/products/0011016650?utm_source=vegalin1029&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202603) — 六回完整模擬，附寂天雲隨身聽 APP
-- [全民英檢初級模擬試題（增訂五版）](https://www.books.com.tw/exep/assp.php/vegalin1029/products/0011012357?utm_source=vegalin1029&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202603) — 經典暢銷改版，附完整解析
+- [全新 GEPT 新制全民英檢初級 聽力＆閱讀題庫大全（10 回）](https://coupa.ng/crVrOT) — 初試 10 回，題量充足，附 MP3 和 QR 碼線上音檔
+- [怪物講師 GEPT 全民英檢初級 10 回模擬試題解析套書（初試＋複試）](https://coupa.ng/crVrOU) — 初試複試都有，解析完整
+- [常春藤 GEPT 全民英檢初級複試全真模擬試題 10 回](https://coupa.ng/crVrRl) — 專攻複試寫作和口說，含翻譯解答
 
-> *以上連結為博客來聯盟行銷連結，透過連結購買不會增加你的費用，但可以幫助我們持續提供免費內容，感謝支持！*
+> *我可能會從合作夥伴的活動中收取佣金。以上為酷澎分潤連結，透過連結購買不會增加你的費用，但可以幫助我們持續提供免費內容，感謝支持！*
 
 ## 結語
 
